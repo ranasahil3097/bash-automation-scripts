@@ -1,0 +1,19 @@
+# Logs
+*.log
+health.log
+cron.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor swap files
+*.swp
+*.bak
+*~
+
+# Secrets / credentials (NEVER commit these!)
+.env
+*.key
+*.pem
+secrets/
